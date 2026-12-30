@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Riccardo Taiello
+image: /assets/img/profile.jpg
 ---
 
 ## About
