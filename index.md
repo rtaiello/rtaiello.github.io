@@ -11,7 +11,7 @@ I hold a Ph.D. in privacy-preserving machine learning from Inria Sophia Antipoli
 #### Senior Research Engineer & ML Engineer — CERN, Switzerland <small>(Feb 2025 – present)</small>
 - **Agentic AI security:** developing an MCP integration for CERNBox, CERN's file-sharing service, with an indexing pipeline for agentic RAG and retrieval-time authorization based on the requesting user's existing file permissions.
 - **Scientific leadership:** leading a team of researchers, PhD students and engineers across European medical institutions working on privacy-preserving AI and distributed machine learning.
-- **Privacy-preserving analytics:** federated analytics and distributed differential privacy for statistical analysis across hospitals, keeping raw patient data at each site ([UMBRELLA](https://umbrella-project.eu/) project).
+- **Privacy-preserving analytics:** federated analytics and distributed differential privacy for statistical analysis across hospitals, keeping raw patient data at each site (UMBRELLA project).
 
 #### ML Engineer & Privacy Research Engineer — [Fed-BioMed](https://fedbiomed.org/), Inria <small>(Oct 2021 – Sep 2024)</small>
 - Led the design and delivery of secure aggregation in Fed-BioMed, adopted by hospitals across France and Germany.
