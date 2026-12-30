@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="#1f3b73"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-1" fill="#ffffff">RT</text>
+  <g fill="#ffffff">
+    <!-- R: stem + bowl (with counter) + leg -->
+    <path fill-rule="evenodd" d="M8 16 H22 A9 9 0 0 1 22 34 H16 V48 H8 Z M16 23 H21.5 A2.5 2.5 0 0 1 21.5 28 H16 Z"/>
+    <path d="M18 33 H26.5 L33 48 H24.5 Z"/>
+    <!-- T: bar + stem -->
+    <path d="M35 16 H57 V24 H50 V48 H42 V24 H35 Z"/>
+  </g>
 </svg>
