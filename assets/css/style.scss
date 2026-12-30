@@ -10,3 +10,11 @@
 #socials > a {
   font-size: 18px;
 }
+
+/* Dates: smaller and muted */
+small.date {
+  font-size: 0.7em;
+  font-weight: normal;
+  opacity: 0.7;
+  white-space: nowrap;
+}

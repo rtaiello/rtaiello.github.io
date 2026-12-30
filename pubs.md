@@ -58,37 +58,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=DkHZcZAA
 - **Privacy Preserving Image Registration**<br>
   <strong>R. Taiello</strong>, M. Önen, O. Humbert, M. Lorenzi<br>
   <em>MICCAI 2022</em> — [Paper](https://doi.org/10.1007/978-3-031-16446-0_13) · [arXiv](https://arxiv.org/abs/2205.10120) · <i class="fab fa-github"></i> [Code](https://github.com/rtaiello/pp_image_registration) · <i class="fa fa-youtube-play"></i> [Video](https://www.youtube.com/watch?v=bNg9xRER_Uk&ab_channel=RiccardoTaiello)
-<details>
-<summary> Bibtex </summary>
-<div class="tip" markdown="1">
-```bibtex
-@inproceedings{taiello2022privacy,
-  author = {Taiello, Riccardo and Önen, Melek and Humbert, Olivier and Lorenzi, Marco},
-  title = {Privacy Preserving Image Registration},
-  booktitle = {Medical Image Computing and Computer Assisted Intervention -- MICCAI 2022},
-  pages = {130--140},
-  year = {2022},
-  doi = {10.1007/978-3-031-16446-0_13}
-}
-```
-</div>
-</details>
 - **Study on Transfer Learning Capabilities for Pneumonia Classification in Chest-X-Rays Images**<br>
   D. Avola, [A. Bacciu](https://andreabac3.github.io), L. Cinque, A. Fagioli, M. R. Marini, <strong>R. Taiello</strong><br>
   <em>Computer Methods and Programs in Biomedicine 2022</em> — [arXiv](https://arxiv.org/abs/2110.02780) · <i class="fab fa-github"></i> [Code](https://github.com/andreabac3/study-transfer-learning-covid-19)
-<details>
-<summary> Bibtex </summary>
-<div class="tip" markdown="1">
-```bibtex
-@article{avola2022study,
-  title={Study on Transfer Learning Capabilities for Pneumonia Classification in Chest-X-Rays Images},
-  author={Avola, Danilo and Bacciu, Andrea and Cinque, Luigi and Fagioli, Alessio and Marini, Marco Raoul and Taiello, Riccardo},
-  journal={Computer Methods and Programs in Biomedicine},
-  pages={106833},
-  year={2022},
-  publisher={Elsevier}
-}
-```
-</div>
-</details>
 <br>
