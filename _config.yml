@@ -2,7 +2,7 @@ remote_theme: pages-themes/minimal@v0.2.0
 plugins:
   - jekyll-remote-theme
 title: Riccardo Taiello
-description: Ph.D. student at Inria Sophia Antipolis (Epione group) and EURECOM.
+description: Senior Research Engineer & ML Engineer at CERN. Privacy-preserving machine learning, federated learning and agentic AI security.
 show_downloads: false
 logo: https://github.com/rtaiello.png?size=420
 github: [metadata]
