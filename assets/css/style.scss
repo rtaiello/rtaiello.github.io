@@ -3,8 +3,22 @@
 
 @import "{{ site.theme }}";
 .wrapper header img {
-  //border-radius: 50%;
   margin-bottom: 20px;
+}
+
+/* Sidebar links (moved from sidebar.html) */
+ul.link a {
+  color: var(--clr-h1-and-bold);
+  text-decoration: none;
+}
+ul.link a:hover, ul.link a:focus {
+  color: var(--clr-a-text-hvr);
+}
+
+/* Smaller round photo and no empty right column on small screens */
+@media print, screen and (max-width: 960px) {
+  .wrapper header { padding-right: 0; }
+  .wrapper header img { max-width: 140px; border-radius: 50%; }
 }
 
 #socials > a {
