@@ -3,7 +3,7 @@ plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
   - jekyll-sitemap
-title: Riccardo Taiello
+title: Riccardo Taiello, Ph.D.
 description: Senior Research Engineer & ML Engineer at CERN. Privacy-preserving machine learning, federated learning and agentic AI security.
 tagline: Senior Research & ML Engineer at CERN
 author: Riccardo Taiello

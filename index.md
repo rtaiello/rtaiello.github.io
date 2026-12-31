@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Riccardo Taiello
+title: Riccardo Taiello, Ph.D.
 image: /assets/img/profile.jpg
 ---
 
