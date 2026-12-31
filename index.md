@@ -13,8 +13,9 @@ I am a **Senior Research Engineer & ML Engineer at [CERN](https://home.cern/)** 
 ## Experience
 
 ### Senior Research Engineer & ML Engineer — CERN, Switzerland (02/2025 – present)
-- **Agentic AI security:** developing an MCP integration for CERNBox, CERN's file-sharing service, with an indexing pipeline for agentic RAG and retrieval-time authorization based on the requesting user's existing file permissions.
-- **Privacy-preserving analytics:** federated analytics and distributed differential privacy for statistical analysis across hospitals, keeping raw patient data at each site (UMBRELLA project).
+- **Document indexing for agentic AI:** building the document indexing and parsing pipeline behind the MCP integration of CERN's document services, including authentication and authorization: retrieval is pre-filtered by the requesting user's existing file permissions.
+- **CAFEIN federated learning platform:** developer of [CAFEIN](https://cafein.web.cern.ch/) for the [TRUSTroke](https://trustroke.eu/) and [UMBRELLA](https://cafein.web.cern.ch/umbrella/) projects, including integration with external partners' systems.
+- **Privacy roadmap:** leading the privacy roadmap, which brings federated analytics, distributed differential privacy and secure aggregation into the platform.
 - **Research coordination:** coordinating research on privacy-preserving machine learning with researchers and Ph.D. students across European medical institutions.
 
 ### ML Engineer & Privacy Research Engineer — [Fed-BioMed](https://fedbiomed.org/), Inria (10/2021 – 09/2024, during Ph.D.)
